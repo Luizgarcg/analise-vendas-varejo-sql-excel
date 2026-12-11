@@ -1,0 +1,1 @@
+# analise-vendas-varejo-sql-excel
